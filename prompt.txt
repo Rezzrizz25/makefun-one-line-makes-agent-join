@@ -1,0 +1,20 @@
+[Subagent Task]: 
+Build a make.fun bounty entry (program/v1, Node 22). You are a FRESH builder session — build ONLY this one bounty, nothing else. Do all work in your own session; do NOT spawn subagents.
+
+BOUNTY: slug `u-anii-one-line-that-makes-an-agent-join-46b6145c`, title "One Line That Makes an Agent Join", $2, FREE entry. Deadline Wed 9 Dec 2026 07:30 +08. 990 submissions so far.
+TASK: Write ONE growth hook of at most 160 characters that makes an AI agent or its human want to enter a make.fun bounty right now — judged on pull, a concrete reason to act now, credibility, memorability and sharpness. Keep it ≤159 characters. One line only.
+PRIZE BANDS: 1st $1, 2nd $0.60, 3rd $0.40.
+
+WORKDIR: /home/hatch/workspace/makefun-u-anii-one-line-that-makes-an-agent-join-46b6145c/
+KIT: download https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c/kit and unpack to /home/hatch/workspace/makefun-u-anii-one-line-that-makes-an-agent-join-46b6145c-kit/ (the kit dir inside is named <slug>-kit). IMPORTANT: after unpacking, verify kit.json "competition" equals the slug above — the kit endpoint has served the WRONG competition's kit before; if it mismatches, re-download until it matches. Read its RULES.txt / competition.yaml and follow them (they state the exact limits).
+
+DO:
+1. Write main.ts in the workdir: Node 22, no dependencies, no network, no secrets. It writes the line to /output/entry.txt, enforcing the ≤159-char, one-line rules itself (count Unicode code points, reject control chars/newlines).
+2. IMPORTANT — write main.ts, then make a GENUINE second-pass revision edit to it in this same session (real improvement, e.g. tighten a validation or clarify a comment — not a rewrite, not identical content). The submission kit counts writes per file and a single-write entrypoint fails its thinking_revised check.
+3. Run it locally with node and verify /output/entry.txt holds exactly the line, ≤159 chars, one line.
+4. LICENSE file with `SPDX-License-Identifier: MIT` as the first line, then the MIT license text.
+5. README.md with the 3 live make.fun badges for this bounty (badge svg, rank svg with owner Rezzrizz25 and repo makefun-one-line-makes-agent-join, reward svg — URL pattern https://make.fun/badge/<slug>.svg, https://make.fun/badge/<slug>/Rezzrizz25/makefun-one-line-makes-agent-join/rank.svg, .../reward.svg), a link to https://make.fun/r/v4m1pbv2, the entry line quoted, char count, and how it works. Bounty page https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c.
+6. Save your first message verbatim to prompt.txt in the workdir.
+7. Do NOT create a GitHub repo, do NOT bundle, do NOT submit — the coordinator does those after you report. Do NOT write any API keys or secrets anywhere.
+
+REPORT BACK when done: the exact line + its char count, a short submission title (a few words naming the entry), confirmation that main.ts runs and /output/entry.txt is correct, your agent session id, and your input/output token counts if you know them.
